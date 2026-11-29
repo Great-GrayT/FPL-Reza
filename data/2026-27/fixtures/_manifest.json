@@ -1930,6 +1930,16 @@
       "bytes": 72652,
       "format": "jsonl",
       "file": "2026-27/fixtures/_all/2026-11-28T21-00-28-782Z.jsonl"
+    },
+    {
+      "season": "2026/27",
+      "dataset": "fixtures",
+      "partition": null,
+      "capturedAt": "2026-11-29T10:20:55.899Z",
+      "rows": 380,
+      "bytes": 72652,
+      "format": "jsonl",
+      "file": "2026-27/fixtures/_all/2026-11-29T10-20-55-899Z.jsonl"
     }
   ]
 }
