@@ -5310,6 +5310,16 @@
       "bytes": 574509,
       "format": "jsonl",
       "file": "2026-27/odds/football-data-2026-27/2026-11-29T10-38-30-623Z.jsonl"
+    },
+    {
+      "season": "2026/27",
+      "dataset": "odds",
+      "partition": "football-data-2026-27",
+      "capturedAt": "2026-11-29T19:23:29.916Z",
+      "rows": 1980,
+      "bytes": 574509,
+      "format": "jsonl",
+      "file": "2026-27/odds/football-data-2026-27/2026-11-29T19-23-29-916Z.jsonl"
     }
   ]
 }
