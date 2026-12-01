@@ -6330,6 +6330,136 @@
       "bytes": 220018,
       "format": "jsonl",
       "file": "2026-27/player-gameweeks/gw12/2026-11-30T11-32-57-626Z.jsonl"
+    },
+    {
+      "season": "2026/27",
+      "dataset": "player-gameweeks",
+      "partition": "gw1",
+      "capturedAt": "2026-12-01T19:13:32.146Z",
+      "rows": 423,
+      "bytes": 200534,
+      "format": "jsonl",
+      "file": "2026-27/player-gameweeks/gw1/2026-12-01T19-13-32-146Z.jsonl"
+    },
+    {
+      "season": "2026/27",
+      "dataset": "player-gameweeks",
+      "partition": "gw2",
+      "capturedAt": "2026-12-01T19:13:32.146Z",
+      "rows": 434,
+      "bytes": 205998,
+      "format": "jsonl",
+      "file": "2026-27/player-gameweeks/gw2/2026-12-01T19-13-32-146Z.jsonl"
+    },
+    {
+      "season": "2026/27",
+      "dataset": "player-gameweeks",
+      "partition": "gw3",
+      "capturedAt": "2026-12-01T19:13:32.146Z",
+      "rows": 458,
+      "bytes": 217129,
+      "format": "jsonl",
+      "file": "2026-27/player-gameweeks/gw3/2026-12-01T19-13-32-146Z.jsonl"
+    },
+    {
+      "season": "2026/27",
+      "dataset": "player-gameweeks",
+      "partition": "gw4",
+      "capturedAt": "2026-12-01T19:13:32.146Z",
+      "rows": 460,
+      "bytes": 218047,
+      "format": "jsonl",
+      "file": "2026-27/player-gameweeks/gw4/2026-12-01T19-13-32-146Z.jsonl"
+    },
+    {
+      "season": "2026/27",
+      "dataset": "player-gameweeks",
+      "partition": "gw5",
+      "capturedAt": "2026-12-01T19:13:32.146Z",
+      "rows": 461,
+      "bytes": 218630,
+      "format": "jsonl",
+      "file": "2026-27/player-gameweeks/gw5/2026-12-01T19-13-32-146Z.jsonl"
+    },
+    {
+      "season": "2026/27",
+      "dataset": "player-gameweeks",
+      "partition": "gw6",
+      "capturedAt": "2026-12-01T19:13:32.146Z",
+      "rows": 461,
+      "bytes": 218640,
+      "format": "jsonl",
+      "file": "2026-27/player-gameweeks/gw6/2026-12-01T19-13-32-146Z.jsonl"
+    },
+    {
+      "season": "2026/27",
+      "dataset": "player-gameweeks",
+      "partition": "gw7",
+      "capturedAt": "2026-12-01T19:13:32.146Z",
+      "rows": 462,
+      "bytes": 218931,
+      "format": "jsonl",
+      "file": "2026-27/player-gameweeks/gw7/2026-12-01T19-13-32-146Z.jsonl"
+    },
+    {
+      "season": "2026/27",
+      "dataset": "player-gameweeks",
+      "partition": "gw8",
+      "capturedAt": "2026-12-01T19:13:32.146Z",
+      "rows": 462,
+      "bytes": 218922,
+      "format": "jsonl",
+      "file": "2026-27/player-gameweeks/gw8/2026-12-01T19-13-32-146Z.jsonl"
+    },
+    {
+      "season": "2026/27",
+      "dataset": "player-gameweeks",
+      "partition": "gw9",
+      "capturedAt": "2026-12-01T19:13:32.146Z",
+      "rows": 462,
+      "bytes": 219026,
+      "format": "jsonl",
+      "file": "2026-27/player-gameweeks/gw9/2026-12-01T19-13-32-146Z.jsonl"
+    },
+    {
+      "season": "2026/27",
+      "dataset": "player-gameweeks",
+      "partition": "gw10",
+      "capturedAt": "2026-12-01T19:13:32.146Z",
+      "rows": 462,
+      "bytes": 219570,
+      "format": "jsonl",
+      "file": "2026-27/player-gameweeks/gw10/2026-12-01T19-13-32-146Z.jsonl"
+    },
+    {
+      "season": "2026/27",
+      "dataset": "player-gameweeks",
+      "partition": "gw11",
+      "capturedAt": "2026-12-01T19:13:32.146Z",
+      "rows": 462,
+      "bytes": 220006,
+      "format": "jsonl",
+      "file": "2026-27/player-gameweeks/gw11/2026-12-01T19-13-32-146Z.jsonl"
+    },
+    {
+      "season": "2026/27",
+      "dataset": "player-gameweeks",
+      "partition": "gw12",
+      "capturedAt": "2026-12-01T19:13:32.146Z",
+      "rows": 462,
+      "bytes": 220018,
+      "format": "jsonl",
+      "file": "2026-27/player-gameweeks/gw12/2026-12-01T19-13-32-146Z.jsonl"
+    },
+    {
+      "season": "2026/27",
+      "dataset": "player-gameweeks",
+      "partition": "gw13",
+      "capturedAt": "2026-12-01T19:13:32.146Z",
+      "rows": 462,
+      "bytes": 215691,
+      "format": "jsonl",
+      "file": "2026-27/player-gameweeks/gw13/2026-12-01T19-13-32-146Z.jsonl"
     }
   ]
 }
