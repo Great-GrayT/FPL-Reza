@@ -6130,6 +6130,16 @@
       "bytes": 9450,
       "format": "jsonl",
       "file": "2026-27/match-weather/2026-27/2026-12-05T12-11-33-620Z.jsonl"
+    },
+    {
+      "season": "2026/27",
+      "dataset": "match-weather",
+      "partition": "2026-27",
+      "capturedAt": "2026-12-05T20:39:29.231Z",
+      "rows": 38,
+      "bytes": 8987,
+      "format": "jsonl",
+      "file": "2026-27/match-weather/2026-27/2026-12-05T20-39-29-231Z.jsonl"
     }
   ]
 }
