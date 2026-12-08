@@ -1500,6 +1500,16 @@
       "bytes": 9852,
       "format": "parquet",
       "file": "2026-27/matches/2026-27/2026-12-07T11-33-16-885Z.parquet"
+    },
+    {
+      "season": "2026/27",
+      "dataset": "matches",
+      "partition": "2026-27",
+      "capturedAt": "2026-12-08T13:13:34.681Z",
+      "rows": 380,
+      "bytes": 9854,
+      "format": "parquet",
+      "file": "2026-27/matches/2026-27/2026-12-08T13-13-34-681Z.parquet"
     }
   ]
 }
