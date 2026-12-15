@@ -1200,6 +1200,16 @@
       "bytes": 357103,
       "format": "jsonl",
       "file": "2026-27/players/_all/2026-12-14T17-22-35-826Z.jsonl"
+    },
+    {
+      "season": "2026/27",
+      "dataset": "players",
+      "partition": null,
+      "capturedAt": "2026-12-15T21:38:47.298Z",
+      "rows": 683,
+      "bytes": 357262,
+      "format": "jsonl",
+      "file": "2026-27/players/_all/2026-12-15T21-38-47-298Z.jsonl"
     }
   ]
 }
