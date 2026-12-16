@@ -1200,6 +1200,16 @@
       "bytes": 11173,
       "format": "jsonl",
       "file": "2026-27/managers/_all/2026-12-15T21-40-46-170Z.jsonl"
+    },
+    {
+      "season": "2026/27",
+      "dataset": "managers",
+      "partition": null,
+      "capturedAt": "2026-12-16T13:29:22.794Z",
+      "rows": 53,
+      "bytes": 11173,
+      "format": "jsonl",
+      "file": "2026-27/managers/_all/2026-12-16T13-29-22-794Z.jsonl"
     }
   ]
 }
