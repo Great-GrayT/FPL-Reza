@@ -1220,6 +1220,16 @@
       "bytes": 8410,
       "format": "jsonl",
       "file": "2026-27/gameweeks/_all/2026-12-16T13-27-23-756Z.jsonl"
+    },
+    {
+      "season": "2026/27",
+      "dataset": "gameweeks",
+      "partition": null,
+      "capturedAt": "2026-12-17T08:25:09.865Z",
+      "rows": 38,
+      "bytes": 8410,
+      "format": "jsonl",
+      "file": "2026-27/gameweeks/_all/2026-12-17T08-25-09-865Z.jsonl"
     }
   ]
 }
