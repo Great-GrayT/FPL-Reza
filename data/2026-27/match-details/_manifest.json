@@ -1330,6 +1330,16 @@
       "bytes": 2243138,
       "format": "jsonl",
       "file": "2026-27/match-details/2026-27/2026-12-29T09-33-11-137Z.jsonl"
+    },
+    {
+      "season": "2026/27",
+      "dataset": "match-details",
+      "partition": "2026-27",
+      "capturedAt": "2026-12-30T09:20:31.577Z",
+      "rows": 173,
+      "bytes": 2282185,
+      "format": "jsonl",
+      "file": "2026-27/match-details/2026-27/2026-12-30T09-20-31-577Z.jsonl"
     }
   ]
 }

@@ -10520,6 +10520,186 @@
       "bytes": 224540,
       "format": "jsonl",
       "file": "2026-27/player-gameweeks/gw17/2026-12-29T09-31-10-846Z.jsonl"
+    },
+    {
+      "season": "2026/27",
+      "dataset": "player-gameweeks",
+      "partition": "gw1",
+      "capturedAt": "2026-12-30T09:18:30.594Z",
+      "rows": 431,
+      "bytes": 204242,
+      "format": "jsonl",
+      "file": "2026-27/player-gameweeks/gw1/2026-12-30T09-18-30-594Z.jsonl"
+    },
+    {
+      "season": "2026/27",
+      "dataset": "player-gameweeks",
+      "partition": "gw2",
+      "capturedAt": "2026-12-30T09:18:30.594Z",
+      "rows": 443,
+      "bytes": 210185,
+      "format": "jsonl",
+      "file": "2026-27/player-gameweeks/gw2/2026-12-30T09-18-30-594Z.jsonl"
+    },
+    {
+      "season": "2026/27",
+      "dataset": "player-gameweeks",
+      "partition": "gw3",
+      "capturedAt": "2026-12-30T09:18:30.594Z",
+      "rows": 468,
+      "bytes": 221772,
+      "format": "jsonl",
+      "file": "2026-27/player-gameweeks/gw3/2026-12-30T09-18-30-594Z.jsonl"
+    },
+    {
+      "season": "2026/27",
+      "dataset": "player-gameweeks",
+      "partition": "gw4",
+      "capturedAt": "2026-12-30T09:18:30.594Z",
+      "rows": 471,
+      "bytes": 223163,
+      "format": "jsonl",
+      "file": "2026-27/player-gameweeks/gw4/2026-12-30T09-18-30-594Z.jsonl"
+    },
+    {
+      "season": "2026/27",
+      "dataset": "player-gameweeks",
+      "partition": "gw5",
+      "capturedAt": "2026-12-30T09:18:30.594Z",
+      "rows": 473,
+      "bytes": 224204,
+      "format": "jsonl",
+      "file": "2026-27/player-gameweeks/gw5/2026-12-30T09-18-30-594Z.jsonl"
+    },
+    {
+      "season": "2026/27",
+      "dataset": "player-gameweeks",
+      "partition": "gw6",
+      "capturedAt": "2026-12-30T09:18:30.594Z",
+      "rows": 473,
+      "bytes": 224220,
+      "format": "jsonl",
+      "file": "2026-27/player-gameweeks/gw6/2026-12-30T09-18-30-594Z.jsonl"
+    },
+    {
+      "season": "2026/27",
+      "dataset": "player-gameweeks",
+      "partition": "gw7",
+      "capturedAt": "2026-12-30T09:18:30.594Z",
+      "rows": 474,
+      "bytes": 224511,
+      "format": "jsonl",
+      "file": "2026-27/player-gameweeks/gw7/2026-12-30T09-18-30-594Z.jsonl"
+    },
+    {
+      "season": "2026/27",
+      "dataset": "player-gameweeks",
+      "partition": "gw8",
+      "capturedAt": "2026-12-30T09:18:30.594Z",
+      "rows": 474,
+      "bytes": 224500,
+      "format": "jsonl",
+      "file": "2026-27/player-gameweeks/gw8/2026-12-30T09-18-30-594Z.jsonl"
+    },
+    {
+      "season": "2026/27",
+      "dataset": "player-gameweeks",
+      "partition": "gw9",
+      "capturedAt": "2026-12-30T09:18:30.594Z",
+      "rows": 474,
+      "bytes": 224605,
+      "format": "jsonl",
+      "file": "2026-27/player-gameweeks/gw9/2026-12-30T09-18-30-594Z.jsonl"
+    },
+    {
+      "season": "2026/27",
+      "dataset": "player-gameweeks",
+      "partition": "gw10",
+      "capturedAt": "2026-12-30T09:18:30.594Z",
+      "rows": 474,
+      "bytes": 225157,
+      "format": "jsonl",
+      "file": "2026-27/player-gameweeks/gw10/2026-12-30T09-18-30-594Z.jsonl"
+    },
+    {
+      "season": "2026/27",
+      "dataset": "player-gameweeks",
+      "partition": "gw11",
+      "capturedAt": "2026-12-30T09:18:30.594Z",
+      "rows": 474,
+      "bytes": 225609,
+      "format": "jsonl",
+      "file": "2026-27/player-gameweeks/gw11/2026-12-30T09-18-30-594Z.jsonl"
+    },
+    {
+      "season": "2026/27",
+      "dataset": "player-gameweeks",
+      "partition": "gw12",
+      "capturedAt": "2026-12-30T09:18:30.594Z",
+      "rows": 474,
+      "bytes": 225618,
+      "format": "jsonl",
+      "file": "2026-27/player-gameweeks/gw12/2026-12-30T09-18-30-594Z.jsonl"
+    },
+    {
+      "season": "2026/27",
+      "dataset": "player-gameweeks",
+      "partition": "gw13",
+      "capturedAt": "2026-12-30T09:18:30.594Z",
+      "rows": 474,
+      "bytes": 225619,
+      "format": "jsonl",
+      "file": "2026-27/player-gameweeks/gw13/2026-12-30T09-18-30-594Z.jsonl"
+    },
+    {
+      "season": "2026/27",
+      "dataset": "player-gameweeks",
+      "partition": "gw14",
+      "capturedAt": "2026-12-30T09:18:30.594Z",
+      "rows": 474,
+      "bytes": 225630,
+      "format": "jsonl",
+      "file": "2026-27/player-gameweeks/gw14/2026-12-30T09-18-30-594Z.jsonl"
+    },
+    {
+      "season": "2026/27",
+      "dataset": "player-gameweeks",
+      "partition": "gw15",
+      "capturedAt": "2026-12-30T09:18:30.594Z",
+      "rows": 474,
+      "bytes": 225514,
+      "format": "jsonl",
+      "file": "2026-27/player-gameweeks/gw15/2026-12-30T09-18-30-594Z.jsonl"
+    },
+    {
+      "season": "2026/27",
+      "dataset": "player-gameweeks",
+      "partition": "gw16",
+      "capturedAt": "2026-12-30T09:18:30.594Z",
+      "rows": 474,
+      "bytes": 225619,
+      "format": "jsonl",
+      "file": "2026-27/player-gameweeks/gw16/2026-12-30T09-18-30-594Z.jsonl"
+    },
+    {
+      "season": "2026/27",
+      "dataset": "player-gameweeks",
+      "partition": "gw17",
+      "capturedAt": "2026-12-30T09:18:30.594Z",
+      "rows": 474,
+      "bytes": 225475,
+      "format": "jsonl",
+      "file": "2026-27/player-gameweeks/gw17/2026-12-30T09-18-30-594Z.jsonl"
+    },
+    {
+      "season": "2026/27",
+      "dataset": "player-gameweeks",
+      "partition": "gw18",
+      "capturedAt": "2026-12-30T09:18:30.594Z",
+      "rows": 474,
+      "bytes": 221990,
+      "format": "jsonl",
+      "file": "2026-27/player-gameweeks/gw18/2026-12-30T09-18-30-594Z.jsonl"
     }
   ]
 }
